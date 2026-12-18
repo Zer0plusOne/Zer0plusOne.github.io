@@ -3,15 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - Zer0PlusOne</title>
-    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Jacquard+24&display=swap" rel="stylesheet">
+    <title>Contact · Zer0PlusOne</title>
+    <meta name="description" content="Contact and social profiles for Zer0PlusOne.">
+    <meta name="theme-color" content="#0d1117">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact · Zer0PlusOne">
+    <meta property="og:description" content="Contact and social profiles for Zer0PlusOne.">
+    <meta property="og:url" content="https://zer0plusone.github.io/contact.html">
+    <meta property="og:image" content="https://zer0plusone.github.io/imgs/icon.jpg">
+    <link rel="icon" type="image/jpeg" href="imgs/icon.jpg">
     <link rel="stylesheet" href="styles/contact-style.css">
+    <link rel="stylesheet" href="styles/site.css">
 </head>
 <body>
     <!-- Header -->
-    <header class="header">
-        <nav class="navbar">
+    <header class="site-header">
+        <nav lang="en" aria-label="Primary">
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About_Me</a></li>
@@ -22,12 +29,12 @@
                 <li><a href="learning-roadmap.html">Roadmap</a></li>
                 <li><a href="community.html">Community</a></li>
                 <li><a href="contact.html">Contact</a></li>
-                <li><a href="docs/">GitBook</a></li>
             </ul>
         </nav>
     </header>
 
     <!-- Reproductor oscuro con botón "Press_Me" -->
+    <main class="contact-stage">
     <div id="video-overlay">
         <div id="video-container">
             <iframe
@@ -36,7 +43,7 @@
                 height="315"
                 src="https://www.youtube.com/embed/RYuesoKNULg?si=r-QJdG0_ty10b0RB&amp;controls=0&amp;clip=UgkxRzfsz5pGFOO1l2qcfSUNrVzZHLd3P6Wu&amp;clipt=ELuzBhj0hgg"
                 title="YouTube video player"
-                frameborder="0"
+                tabindex="-1"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin"
                 allowfullscreen>
@@ -63,6 +70,8 @@
             </a>
         </div>
     </div>
+
+    </main>
 
     <footer>
         <div class="social-links">

@@ -10,6 +10,8 @@ document.addEventListener("DOMContentLoaded", function () {
         // Reproduce el video con sonido
         iframe.src += "&autoplay=1&mute=0"; // Habilita el sonido y autoplay
         iframe.style.opacity = 1; // Muestra el video
+        iframe.tabIndex = 0;
+        iframe.focus();
         playButton.style.display = "none"; // Oculta el botón
 
         // 2. Inicia un countdown de 27.7 segundos
@@ -26,6 +28,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
             // Muestra la tarjeta estática
             staticCard.style.display = "block";
+            staticCard.querySelector("a")?.focus();
         }, 27700); // 27.7 segundos
     });
 

@@ -3,14 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contributions - Zer0PlusOne</title>
-    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Jacquard+24&display=swap" rel="stylesheet">
+    <title>Contributions · Zer0PlusOne</title>
+    <meta name="description" content="Community contributions by Zer0PlusOne.">
+    <meta name="theme-color" content="#0d1117">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contributions · Zer0PlusOne">
+    <meta property="og:description" content="Community contributions by Zer0PlusOne.">
+    <meta property="og:url" content="https://zer0plusone.github.io/contributions.html">
+    <meta property="og:image" content="https://zer0plusone.github.io/imgs/icon.jpg">
+    <link rel="icon" type="image/jpeg" href="imgs/icon.jpg">
     <link rel="stylesheet" href="styles/contribution-style.css">
+    <link rel="stylesheet" href="styles/site.css">
 </head>
 <body>
-    <header class="header">
-        <nav class="navbar">
+    <header class="site-header">
+        <nav lang="en" aria-label="Primary">
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About_Me</a></li>
@@ -21,42 +28,73 @@
                 <li><a href="learning-roadmap.html">Roadmap</a></li>
                 <li><a href="community.html">Community</a></li>
                 <li><a href="contact.html">Contact</a></li>
-                <li><a href="docs/">GitBook</a></li>
             </ul>
         </nav>
     </header>
 
-    <section class="contributions-section">
-        <h1 class="neon-title">My Contributions</h1>
-        <div class="intro-message">
-            <p>
-                As I'm relatively new to the field and have been focusing on honing my skills independently, 
-                this section is currently sparse. However, I'm actively working on expanding my contributions 
-                and plan to contribute to open-source software improvements in the near future. Stay tuned!
-            </p>
-        </div>
-        <div class="contributions-list">
-            <!-- Ejemplo de contribución 1 -->
-            <div class="contribution-item">
-                <div class="contribution-icon">🔒</div>
-                <div class="contribution-content">
-                    <h2 class="contribution-title">Discord Security Bot</h2>
-                    <p class="contribution-description">Developed a Discord bot with advanced security features, including spam detection and permission auditing.</p>
-                    <a href="https://github.com/Zer0PlusOne/Discord-Bot" class="contribution-link">Closed source</a>
-                </div>
-            </div>
+    <main class="contributions-section">
+        <header class="contributions-heading">
+            <h1 class="neon-title">My Contributions</h1>
+            <p>Community work with OwlSec, my participation in CyberHack, and a Discord security project.</p>
+        </header>
 
-            <!-- Ejemplo de contribución 2 -->
-            <div class="contribution-item">
-                <div class="contribution-icon">🦉</div>
-                <div class="contribution-content">
-                    <h2 class="contribution-title">OWLSEC - CTF Team</h2>
-                    <p class="contribution-description">Currently part of the CTF Team of the discord community OWLSEC, managed by <a href=https://www.instagram.com/srhoe/ ><strong>@srhoe</strong></strong></a>. Currently at time of writing this team #23 in the global team ranking of HTB. </p>
-                    <a href="https://discord.com/invite/owlsec" class="contribution-link">Join Discord</a>
+        <div class="contributions-list">
+            <section class="contribution-item" aria-labelledby="owlsec-title">
+                <h2 class="contribution-title" id="owlsec-title">OwlSec</h2>
+                <p>OwlSec is a cybersecurity community on Discord founded by <a href="https://www.instagram.com/srhoe/">@srhoe</a>. The community offers mentoring in ethical hacking and capture-the-flag (CTF) challenges, giving members a place to learn alongside others working on the same skills.</p>
+
+                <h3>How my role evolved</h3>
+                <p>I now represent OwlSec in the Spanish-speaking world. I previously served as Spanish Ambassador and Mentor. Community representation connects people with the wider group, while mentoring helps learners find a starting point and build from there.</p>
+
+                <h3>Learning materials</h3>
+                <p>I publish introductory materials for people getting started in both defensive and offensive security.</p>
+                <dl class="contribution-tracks">
+                    <div>
+                        <dt>Defensive security</dt>
+                        <dd>For readers starting to learn how systems and networks are protected, and how defenders recognise and respond to security issues.</dd>
+                    </div>
+                    <div>
+                        <dt>Offensive security</dt>
+                        <dd>For readers starting to learn how security assessments identify weaknesses and why those findings matter.</dd>
+                    </div>
+                </dl>
+
+                <h3>CTF team</h3>
+                <p>I’m part of the OwlSec CTF team. When I originally wrote this entry, the team was ranked #23 globally on Hack The Box.</p>
+                <a href="https://discord.com/invite/owlsec" class="contribution-link">Join OwlSec on Discord</a>
+            </section>
+
+            <section class="contribution-item" aria-labelledby="cyberhack-title">
+                <h2 class="contribution-title" id="cyberhack-title">CyberHack</h2>
+
+                <h3>My attendance</h3>
+                <dl class="contribution-timeline">
+                    <div>
+                        <dt>2024</dt>
+                        <dd>I attended CyberHack as a member.</dd>
+                    </div>
+                    <div>
+                        <dt>2025</dt>
+                        <dd>I attended as a guest of honour at the invitation of the <span lang="ca">Agència de Ciberseguretat de Catalunya</span>.</dd>
+                    </div>
+                </dl>
+
+                <h3>About the 2025 Ciberhack</h3>
+                <p>ENTI-UB and the Agency organised the 2025 Ciberhack as a cybersecurity hackathon for vocational students. Teams tackled practical digital-security challenges. The event also gave students a place to meet peers and connect with organisations in the sector.</p>
+                <p>Training and public awareness are part of the Agency’s work across Catalonia, alongside prevention and incident response. Ciberhack brings the training side into a setting where students can apply what they have learned together.</p>
+                <div class="contribution-references">
+                    <a href="https://www.ciberhack.cat/edicions-anteriors/">Ciberhack 2025 recap</a>
+                    <a href="https://ciberseguretat.gencat.cat/ca/agencia/que-fem">About the Agency’s work</a>
                 </div>
-            </div>
+            </section>
+
+            <section class="contribution-item" aria-labelledby="discord-bot-title">
+                <h2 class="contribution-title" id="discord-bot-title">Discord Security Bot</h2>
+                <p class="contribution-description">Developed a Discord bot with advanced security features, including spam detection and permission auditing.</p>
+                <p class="contribution-status">Closed source</p>
+            </section>
         </div>
-    </section>
+    </main>
 
     <footer>
         <div class="social-links">

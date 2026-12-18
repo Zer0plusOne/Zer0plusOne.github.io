@@ -1,178 +1,152 @@
-/* contributions-style.css */
-body {
-    background-color: #0d1117;
-    color: #c9d1d9;
-    font-family: 'Courier New', Courier, monospace;
-    overflow-x: hidden;
-}
-
-/* Header */
-.header {
-    background-color: #161b22ee;
-    backdrop-filter: blur(10px);
-    padding: 15px 0;
-    position: fixed;
-    width: 100%;
-    top: 0;
-    z-index: 1000;
-    border-bottom: 2px solid #6a29e2;
-    box-shadow: 0 0 25px rgba(106, 41, 226, 0.3);
-}
-
-.navbar {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 20px;
-}
-
-.navbar ul {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    justify-content: center;
-    gap: 15px;
-    flex-wrap: wrap;
-}
-
-.navbar li {
-    position: relative;
-}
-
-.navbar a {
-    text-decoration: none;
-    color: #58ff7c;
-    font-family: 'Pixelify Sans', sans-serif;
-    font-size: 1.2rem;
-    padding: 10px 20px;
-    border-radius: 5px;
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-    border: 1px solid transparent;
-}
-
-.navbar a:hover {
-    background: #6a29e233;
-    border-color: #58ff7c;
-    text-shadow: 0 0 15px #58ff7c;
-    transform: translateY(-2px);
-}
-
-.navbar a[href="contributions.html"] {
-    background: #6a29e266;
-    border-color: #58ff7c;
-    box-shadow: 0 0 15px rgba(88, 255, 124, 0.3);
-}
-
-/* Sección de contribuciones */
 .contributions-section {
-    padding: 150px 20px 100px;
-    text-align: center;
+    width: min(100% - 2rem, 61rem);
+    margin-inline: auto;
+    padding-block: var(--space-5);
+}
+
+.contributions-heading {
+    padding: var(--space-3) 0 var(--space-4);
+    margin-bottom: var(--space-4);
+    border-bottom: var(--border);
 }
 
 .neon-title {
-    font-family: 'Pixelify Sans';
-    font-size: 4rem;
-    color: #58ff7c;
-    text-shadow: 0 0 25px #58ff7c;
-    margin-bottom: 30px;
+    margin: 0;
+    color: var(--accent-green);
+    font: 600 clamp(2.15rem, 7vw, 4rem) / 1 var(--font-pixel);
+    overflow-wrap: anywhere;
 }
 
-.intro-message {
-    max-width: 800px;
-    margin: 0 auto 50px;
-    font-size: 1.1rem;
-    line-height: 1.6;
-    color: #8b949e;
+.contributions-heading p {
+    margin: var(--space-3) 0 0;
+    color: var(--text-soft);
 }
 
 .contributions-list {
-    max-width: 800px;
-    margin: 0 auto;
-    text-align: left;
+    display: grid;
+    gap: var(--space-4);
 }
 
 .contribution-item {
-    display: flex;
-    align-items: center;
-    background: rgba(22, 27, 34, 0.9);
-    border: 1px solid #6a29e255;
-    border-radius: 15px;
-    padding: 20px;
-    margin-bottom: 20px;
-    transition: all 0.3s ease;
+    min-width: 0;
+    padding: var(--space-5);
+    border: var(--border);
+    border-inline-start: 2px solid var(--accent-violet);
+    background: var(--surface);
+    overflow-wrap: anywhere;
 }
 
-.contribution-item:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 0 20px rgba(88, 255, 124, 0.3);
-    border-color: #58ff7c;
-}
-
-.contribution-icon {
-    font-size: 2.5rem;
-    margin-right: 20px;
-    color: #58ff7c;
-    text-shadow: 0 0 15px #58ff7c;
-}
-
-.contribution-content {
-    flex: 1;
+.contribution-title,
+.contribution-item h3 {
+    margin: 0;
+    line-height: 1.2;
+    font-family: var(--font-pixel);
 }
 
 .contribution-title {
-    font-family: 'Pixelify Sans';
-    font-size: 1.5rem;
-    color: #58ff7c;
-    margin-bottom: 10px;
+    color: var(--accent-green);
+    font-size: clamp(1.6rem, 3vw, 2rem);
 }
 
-.contribution-description {
-    font-size: 1rem;
+.contribution-item h3 {
+    margin-top: var(--space-4);
+    color: var(--violet-text);
+    font-size: 1.12rem;
+}
+
+.contribution-item p {
+    max-width: 74ch;
+    margin: var(--space-2) 0 0;
     line-height: 1.6;
-    color: #8b949e;
-    margin-bottom: 15px;
 }
 
-.contribution-link {
-    display: inline-block;
-    padding: 8px 16px;
-    background: #6a29e2;
-    color: #fff;
-    text-decoration: none;
-    border-radius: 5px;
-    transition: all 0.3s ease;
+.contribution-item a {
+    text-underline-offset: .2em;
 }
 
-.contribution-link:hover {
-    background: #58ff7c;
-    color: #161b22;
-    box-shadow: 0 0 15px #58ff7c;
+.contribution-item a:hover { color: var(--accent-green); }
+
+.contribution-timeline,
+.contribution-tracks {
+    margin: var(--space-3) 0 0;
 }
 
-/* Footer */
-footer {
-    background-color: #161b22;
-    padding: 15px 0;
-    position: fixed;
-    bottom: 0;
-    width: 100%;
-    z-index: 1000;
+.contribution-tracks {
+    display: grid;
+    gap: var(--space-2);
+}
+
+.contribution-tracks > div {
+    padding: var(--space-3);
+    background-color: var(--bg-main);
+    border: var(--border);
+}
+
+.contribution-tracks dt {
+    margin: 0 0 var(--space-1);
+    color: var(--accent-green);
+    font: 500 1.075rem / 1.2 var(--font-pixel);
+}
+
+.contribution-timeline > div {
+    display: grid;
+    grid-template-columns: 3.25rem minmax(0, 1fr);
+    gap: var(--space-2);
+    padding: var(--space-2) 0;
+    border-bottom: var(--border);
+}
+
+.contribution-timeline dt {
+    color: var(--accent-green);
+    font-weight: 700;
+}
+
+.contribution-tracks dd,
+.contribution-timeline dd {
+    min-width: 0;
+    margin: 0;
+    color: var(--text-main);
+}
+
+.contribution-link,
+.contribution-references a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: var(--space-1) var(--space-2);
+    border: var(--border);
+    background: var(--bg-main);
+    font-family: var(--font-pixel);
+}
+
+.contribution-link,
+.contribution-references {
+    margin-top: var(--space-3);
+}
+
+.contribution-references {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+}
+
+.contribution-item .contribution-status {
+    color: var(--violet-text);
+    font-family: var(--font-pixel);
+}
+
+@media (min-width: 44rem) {
+    .contribution-tracks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 .social-links {
     display: flex;
     justify-content: center;
-    gap: 30px;
 }
 
 .social-links a {
-    color: #58a6ff;
+    font-family: var(--font-pixel);
     text-decoration: none;
-    font-family: 'Pixelify Sans';
-    transition: all 0.3s ease;
 }
 
-.social-links a:hover {
-    color: #58ff7c;
-    text-shadow: 0 0 15px rgba(88, 255, 124, 0.4);
-}
+.social-links a:hover { color: var(--accent-green); }

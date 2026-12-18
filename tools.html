@@ -3,14 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zer0PlusOne's Web</title>
-    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Jacquard+24&display=swap" rel="stylesheet">
+    <title>Tools · Zer0PlusOne</title>
+    <meta name="description" content="Tools and projects by Zer0PlusOne.">
+    <meta name="theme-color" content="#0d1117">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Tools · Zer0PlusOne">
+    <meta property="og:description" content="Tools and projects by Zer0PlusOne.">
+    <meta property="og:url" content="https://zer0plusone.github.io/tools.html">
+    <meta property="og:image" content="https://zer0plusone.github.io/imgs/icon.jpg">
+    <link rel="icon" type="image/jpeg" href="imgs/icon.jpg">
     <link rel="stylesheet" href="styles/tool-style.css">
+    <link rel="stylesheet" href="styles/site.css">
 </head>
-<body>
-    <header class="header">
-        <nav class="navbar">
+<body class="tools-page">
+    <header class="site-header">
+        <nav lang="en" aria-label="Primary">
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About_Me</a></li>
@@ -21,47 +28,100 @@
                 <li><a href="learning-roadmap.html">Roadmap</a></li>
                 <li><a href="community.html">Community</a></li>
                 <li><a href="contact.html">Contact</a></li>
-                <li><a href="docs/">GitBook</a></li>
             </ul>
         </nav>
     </header>
 
-    <section class="tools-section">
-        <h1 class="neon-title">My Toolbox</h1>
-        <div class="tools-grid">
-            <!-- Ejemplo de herramienta 1 -->
-            <div class="tool-card">
-                <div class="tool-icon">💀</div>
-                <h2 class="tool-title">DEDSEC_TOOL</h2>
-                <p class="tool-description">Multi-Tool focused on cyersecurity. For Local Pentest and Forensics <strong>[Still under development]</strong></p>
-                <a href="https://github.com/Zer0PlusOne/DEDSEC.TOOL" class="tool-link">See on GitHub</a>
-            </div>
+    <main class="tools-section">
+        <header class="board-header">
+            <p class="board-channel">BBS / Tool index</p>
+            <h1>My Toolbox</h1>
+        </header>
 
-            <!-- Ejemplo de herramienta 2 -->
-            <div class="tool-card">
-                <div class="tool-icon">🐶</div>
-                <h2 class="tool-title">SNIFFER</h2>
-                <p class="tool-description">Fast program that shows the incoming and outcoming packages of your machine.</p>
-                <a href="https://github.com/Zer0plusOne/SNIFFER" class="tool-link">See on GitHub</a>
-            </div>
+        <nav class="tool-menu" aria-label="Tool index" id="tool-index" tabindex="-1">
+            <ol>
+                <li><a href="#tool-dedsec-tool"><span class="board-index" aria-hidden="true">01</span>DEDSEC_TOOL</a></li>
+                <li><a href="#tool-sniffer"><span class="board-index" aria-hidden="true">02</span>SNIFFER</a></li>
+                <li><a href="#tool-unmasker"><span class="board-index" aria-hidden="true">03</span>UNMASKER</a></li>
+                <li><a href="#tool-credhunt"><span class="board-index" aria-hidden="true">04</span>CredHunt</a></li>
+                <li><a href="#tool-sateleye"><span class="board-index" aria-hidden="true">05</span>SATELEYE</a></li>
+                <li><a href="#tool-icmp-inspector"><span class="board-index" aria-hidden="true">06</span>ICMP_Inspector</a></li>
+            </ol>
+        </nav>
 
-            <!-- Ejemplo de herramienta 3 -->
-            <div class="tool-card">
-                <div class="tool-icon">🕵️</div>
-                <h2 class="tool-title">UNMASKER</h2>
-                <p class="tool-description">Little and functional program that allows the user get the ip of a desired server/web.</p>
-                <a href="https://github.com/Zer0plusOne/UnMask" class="tool-link">See on GitHub</a>
-            </div>
+        <ol class="tools-grid" role="list">
+            <li>
+                <article class="tool-card" id="tool-dedsec-tool" tabindex="-1" aria-labelledby="tool-dedsec-tool-title">
+                    <div class="tool-card-heading">
+                        <span class="board-index" aria-hidden="true">01</span>
+                        <h2 class="tool-title" id="tool-dedsec-tool-title">DEDSEC_TOOL</h2>
+                    </div>
+                    <p class="tool-description">Multi-Tool focused on cyersecurity. For Local Pentest and Forensics <strong>[Still under development]</strong></p>
+                    <a href="https://github.com/Zer0PlusOne/DEDSEC.TOOL" class="tool-link" aria-label="See DEDSEC_TOOL on GitHub">See on GitHub</a>
+                </article>
+            </li>
 
-            <!-- Ejemplo de herramienta 4 -->
-            <div class="tool-card">
-                <div class="tool-icon">🔧</div>
-                <h2 class="tool-title">AUTOMATION SCRIPTS</h2>
-                <p class="tool-description">Bunch of bash and Pshell scripts to do all the repetitive tasks for you.</p>
-                <a href="https://www.youtube.com/watch?v=xvFZjo5PgG0" class="tool-link"><strong>UNDER DEVELOPMENT</strong></a>
-            </div>
+            <li>
+                <article class="tool-card" id="tool-sniffer" tabindex="-1" aria-labelledby="tool-sniffer-title">
+                    <div class="tool-card-heading">
+                        <span class="board-index" aria-hidden="true">02</span>
+                        <h2 class="tool-title" id="tool-sniffer-title">SNIFFER</h2>
+                    </div>
+                    <p class="tool-description">Fast program that shows the incoming and outcoming packages of your machine.</p>
+                    <a href="https://github.com/Zer0plusOne/SNIFFER" class="tool-link" aria-label="See SNIFFER on GitHub">See on GitHub</a>
+                </article>
+            </li>
+
+            <li>
+                <article class="tool-card" id="tool-unmasker" tabindex="-1" aria-labelledby="tool-unmasker-title">
+                    <div class="tool-card-heading">
+                        <span class="board-index" aria-hidden="true">03</span>
+                        <h2 class="tool-title" id="tool-unmasker-title">UNMASKER</h2>
+                    </div>
+                    <p class="tool-description">Little and functional program that allows the user get the ip of a desired server/web.</p>
+                    <a href="https://github.com/Zer0plusOne/UnMask" class="tool-link" aria-label="See UNMASKER on GitHub">See on GitHub</a>
+                </article>
+            </li>
+
+            <li>
+                <article class="tool-card" id="tool-credhunt" tabindex="-1" aria-labelledby="tool-credhunt-title">
+                    <div class="tool-card-heading">
+                        <span class="board-index" aria-hidden="true">04</span>
+                        <h2 class="tool-title" id="tool-credhunt-title">CredHunt</h2>
+                    </div>
+                    <p class="tool-description">Field-tested PowerShell toolkit for discovering plaintext credentials, tokens, API keys, connection strings, and autologon secrets during authorized Windows Red Team assessments.</p>
+                    <a href="https://github.com/Zer0plusOne/CredHunt" target="_blank" rel="noopener noreferrer" class="tool-link" aria-label="See CredHunt on GitHub">See on GitHub</a>
+                </article>
+            </li>
+
+            <li>
+                <article class="tool-card" id="tool-sateleye" tabindex="-1" aria-labelledby="tool-sateleye-title">
+                    <div class="tool-card-heading">
+                        <span class="board-index" aria-hidden="true">05</span>
+                        <h2 class="tool-title" id="tool-sateleye-title">SATELEYE</h2>
+                    </div>
+                    <p class="tool-description">NORAD-inspired orbital intelligence system built with Flask and Leaflet. Visualize real-time satellite activity with radar overlays, auto-updating UCS data, and a classified dark interface — all running locally for secure, offline operation.</p>
+                    <a href="https://github.com/Zer0plusOne/SATELEYE" target="_blank" rel="noopener noreferrer" class="tool-link" aria-label="See SATELEYE on GitHub">See on GitHub</a>
+                </article>
+            </li>
+
+            <li>
+                <article class="tool-card" id="tool-icmp-inspector" tabindex="-1" aria-labelledby="tool-icmp-inspector-title">
+                    <div class="tool-card-heading">
+                        <span class="board-index" aria-hidden="true">06</span>
+                        <h2 class="tool-title" id="tool-icmp-inspector-title">ICMP_Inspector</h2>
+                    </div>
+                    <p class="tool-description">Lightweight Python script designed to capture and analyze incoming ICMP packets on the <code>eth0</code> interface designed specifically to extract hidden data sent via the ICMP protocol.</p>
+                    <a href="https://github.com/Zer0plusOne/ICMP_Inspector" target="_blank" rel="noopener noreferrer" class="tool-link" aria-label="See ICMP_Inspector on GitHub">See on GitHub</a>
+                </article>
+            </li>
+        </ol>
+
+        <div class="board-status">
+            <span class="board-count"><span class="board-cursor" aria-hidden="true"></span>6 tools</span>
+            <a href="#tool-index">Back to index</a>
         </div>
-    </section>
+    </main>
 
     <footer>
         <div class="social-links">

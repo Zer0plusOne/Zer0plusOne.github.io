@@ -356,6 +356,7 @@ function renderReaderHTML(content) {
     const reader = document.getElementById("reader-content");
     if (reader) {
         reader.innerHTML = content;
+        reader.closest(".reader-panel")?.scrollTo(0, 0);
     }
 }
 

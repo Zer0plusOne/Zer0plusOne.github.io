@@ -3,16 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/gif" href="imgs/icon.jpg">
-    <title>Zer0PlusOne's Web</title>
-    <link href="https://fonts.googleapis.com/css2?family=Jacquard+24&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans&display=swap" rel="stylesheet">
+    <title>Bookshelf · Zer0PlusOne</title>
+    <meta name="description" content="A personal library of Markdown notes.">
+    <meta name="theme-color" content="#0d1117">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Bookshelf · Zer0PlusOne">
+    <meta property="og:description" content="A personal library of Markdown notes.">
+    <meta property="og:url" content="https://zer0plusone.github.io/blog.html">
+    <meta property="og:image" content="https://zer0plusone.github.io/imgs/icon.jpg">
+    <link rel="icon" type="image/jpeg" href="imgs/icon.jpg">
     <link rel="stylesheet" href="styles/blog-style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github-dark.min.css">
+    <link rel="stylesheet" href="styles/site.css">
 </head>
 <body>
-    <header class="header">
-        <nav class="navbar">
+    <header class="site-header">
+        <nav lang="en" aria-label="Primary">
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About_Me</a></li>
@@ -37,21 +43,23 @@
             <div class="bookshelf-head">
                 <p class="panel-kicker">Bookshelf</p>
                 <h1>Zer0plusOne's Bookshelf</h1>
-                <p class="panel-description">My little personal library of markdown notes to be shared with you all.</p>
-                <p class="panel-instructions">All the <code>.md</code> files are available in the <code>/Bookshelf</code> directory on the repository in my personal github.</p>
                 <button id="refresh-books" class="refresh-button" type="button">Reload Index</button>
             </div>
             <div id="bookshelf-status" class="bookshelf-status" aria-live="polite"></div>
             <nav id="book-list" class="book-list" aria-label="Bookshelf markdown files"></nav>
+            <div class="bookshelf-notes">
+                <p class="panel-description">My little personal library of markdown notes to be shared with you all.</p>
+                <p class="panel-instructions">All the <code>.md</code> files are available in the <code>/Bookshelf</code> directory on the repository in my personal github.</p>
+            </div>
         </aside>
 
-        <article class="reader-panel">
+        <article class="reader-panel" tabindex="0" aria-labelledby="reader-title">
             <header class="reader-head">
+                <p id="reader-meta" class="reader-tab">/Bookshelf</p>
                 <div class="reader-head-top">
                     <h2 id="reader-title">Waiting for your first chapter...</h2>
                     <div id="language-switcher" class="language-switcher" aria-label="Language selector"></div>
                 </div>
-                <p id="reader-meta">Add <code>.md</code> files to <code>/Bookshelf</code> and they will show up here.</p>
             </header>
             <div id="reader-content" class="reader-content">
                 <p class="reader-placeholder">Selecciona un archivo para empezar a leer.</p>

@@ -3,21 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta property="og:title" content="Zer0PlusOne's Web - Portfolio" />
-    <meta property="og:description" content="Welcome to Zer0PlusOne's personal portfolio. Explore projects, certifications, and achievements." />
-    <meta property="og:url" content="https://zer0plusone.github.io" />
-    <meta property="og:image" content="https://avatars.githubusercontent.com/u/82466341?v=4" />
-    <meta name="theme-color" content="#8000ff" />
-    <link rel="icon" type="image/gif" href="imgs/icon.jpg">
-    <title>Zer0PlusOne's Web</title>
-    <link href="https://fonts.googleapis.com/css2?family=Jacquard+24&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans&display=swap" rel="stylesheet">
+    <title>Zer0PlusOne’s Web</title>
+    <meta name="description" content="Personal portfolio of Zer0PlusOne.">
+    <meta name="theme-color" content="#0d1117">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Zer0PlusOne’s Web">
+    <meta property="og:description" content="Personal portfolio of Zer0PlusOne.">
+    <meta property="og:url" content="https://zer0plusone.github.io/">
+    <meta property="og:image" content="https://zer0plusone.github.io/imgs/icon.jpg">
+    <link rel="icon" type="image/jpeg" href="imgs/icon.jpg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github-dark.min.css">
     <link rel="stylesheet" href="styles/home-style.css">
+    <link rel="stylesheet" href="styles/site.css">
 </head>
 <body>
-    <header class="header">
-        <nav class="navbar">
+    <header class="site-header">
+        <nav lang="en" aria-label="Primary">
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About_Me</a></li>
@@ -28,29 +29,27 @@
                 <li><a href="learning-roadmap.html">Roadmap</a></li>
                 <li><a href="community.html">Community</a></li>
                 <li><a href="contact.html">Contact</a></li>
-                <li><a href="docs/">GitBook</a></li>
             </ul>
         </nav>
     </header>
 
-    <section class="home-section">
+    <main class="home-section">
         <div class="home-content">
             <div class="text-half">
-                <div class="background-image"></div>
-                <h1>Welcome to my page</h1>
-                <h2>Zer0PlusOne</h2>
+                <p class="home-intro">Welcome to my page</p>
+                <h1>Zer0PlusOne</h1>
             <div class="docs-card">
-                <h3>GitBook</h3>
+                <h2>GitBook</h2>
                 <p>Documentación personal sobre ciberseguridad, herramientas, writeups y roadmap de proyectos.</p>
                 <a class="docs-button" href="blog.html">Abrir documentación</a>
             </div>
             </div>
-            <div class="readme-half">
-                <h3 id="neon-bar">[███████████████████████████████████████]</h3>
+            <div class="readme-half" role="region" aria-label="GitHub README" tabindex="0">
+                <div id="neon-bar" aria-hidden="true">[███████████████████████████████████████]</div>
                 <div id="github-readme"></div>
             </div>
         </div>
-    </section>
+    </main>
 
     <footer>
         <div class="social-links">
@@ -59,7 +58,7 @@
             <a href="https://x.com/ASteam_Zer0" target="_blank">Twitter</a>
         </div>
     </footer>
-    <script src="/libs/marked.min.js"></script>
+    <script src="libs/marked.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
     <script src="scripts/scripts.js"></script>
 </body>
